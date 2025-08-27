@@ -1,0 +1,12 @@
+langchain
+python-dotenv
+langchain_community
+pypdf
+streamlit
+langchain_core
+langchain-groq
+sse_starlette
+langchain_chroma
+langchain_huggingface
+sentence-transformers
+tf-keras
